@@ -1,0 +1,4 @@
+Hery: Selamat siang
+Kurir: Halo, apa ada yang bisa saya bantu mas?
+Hery: Saya ingin mengambil pesanan
+Bos kurir: Iya silahkan mas, pesanan nya ada disini
